@@ -1,0 +1,4 @@
+[submodule "Vendor/ShanYanOfficial"]
+	path = Vendor/ShanYanOfficial
+	url = https://github.com/253CL/flash_iOS.git
+	shallow = true
