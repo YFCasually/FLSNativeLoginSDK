@@ -1,0 +1,852 @@
+{
+  "schemaVersion": 1,
+  "reviewDate": "2026-12-07",
+  "package": "FLSNativeLoginSDK",
+  "publication": {
+    "plannedVersion": "0.1.0",
+    "mode": "remote_package_with_official_vendor_submodule_and_direct_tencent_archive",
+    "vendorUploadsPermitted": false,
+    "releaseAttachments": [],
+    "status": "remote_source_commit_available_release_status_not_recorded",
+    "distribution": "Publish package source, notices, provenance, .gitmodules and pinned gitlink only. No vendor binary blobs or vendor archive assets are mirrored in this repository or its releases.",
+    "applicationRequirement": "Applications consume the remote package repository; no developer-specific filesystem paths or manual vendor provisioning are required."
+  },
+  "archives": [
+    {
+      "file": "flash_iOS-2.3.7.3.zip",
+      "requestedURL": "https://codeload.github.com/253CL/flash_iOS/zip/refs/tags/2.3.7.3",
+      "finalURL": "https://codeload.github.com/253CL/flash_iOS/zip/refs/tags/2.3.7.3",
+      "httpStatus": 200,
+      "retrievedAt": "2026-12-07T06:35:18.259827+00:00",
+      "bytes": 11474740,
+      "sha256": "60fb574cab6686ef82908739c23d29b7d7db5c965f5459773cab5feb96795f14",
+      "headers": {
+        "Content-Type": "application/zip",
+        "Content-Length": "11474740",
+        "ETag": "\"b9318b4d4b7b9eb372f3487e9083401b348f3be80dff73084d5892b00d6ec4c9\"",
+        "Date": "Mon, 07 Dec 2026 06:35:16 GMT"
+      },
+      "inventoryFile": "flash_iOS-2.3.7.3.zip.files.json",
+      "archiveFileCount": 106,
+      "validXCFrameworkRoots": [
+        "flash_iOS-2.3.7.3/framework/CL_ShanYanSDK.xcframework",
+        "flash_iOS-2.3.7.3/framework/EAccountApiSDK.xcframework",
+        "flash_iOS-2.3.7.3/framework/OAuth.xcframework",
+        "flash_iOS-2.3.7.3/framework/TYRZUISDK.xcframework"
+      ]
+    },
+    {
+      "file": "OpenSDK2.0.5.zip",
+      "requestedURL": "https://dldir1.qq.com/WechatWebDev/opensdk/XCFramework/OpenSDK2.0.5.zip",
+      "finalURL": "https://dldir1.qq.com/WechatWebDev/opensdk/XCFramework/OpenSDK2.0.5.zip",
+      "httpStatus": 200,
+      "retrievedAt": "2026-12-07T06:35:16.193311+00:00",
+      "bytes": 4415542,
+      "sha256": "00e7c16d76de05cae3f96fd051b928147a17e2047169a5a6e10631a293f0dd14",
+      "headers": {
+        "Content-Type": "application/octet-stream",
+        "Content-Length": "4415542",
+        "Last-Modified": "Wed, 18 Nov 2026 11:54:20 GMT",
+        "Date": "Wed, 18 Nov 2026 12:37:47 GMT"
+      },
+      "inventoryFile": "OpenSDK2.0.5.zip.files.json",
+      "archiveFileCount": 53,
+      "validXCFrameworkRoots": [
+        "WechatOpenSDK.xcframework"
+      ]
+    }
+  ],
+  "components": [
+    {
+      "name": "CL_ShanYanSDK",
+      "version": "2.3.7.3",
+      "versionEvidence": "2.3.7",
+      "archive": "flash_iOS-2.3.7.3.zip",
+      "archiveMember": "flash_iOS-2.3.7.3/framework/CL_ShanYanSDK.xcframework",
+      "terms": "MIT root LICENSE conflicts with LGPL in the same vendor-tagged podspec; scope and applicable terms unresolved.",
+      "redistributionStatus": "unconfirmed_do_not_upload",
+      "acquisition": "official_git_submodule_pinned_commit",
+      "comparison": {
+        "matchedFiles": 22,
+        "differentFiles": 0
+      },
+      "files": [
+        {
+          "path": "Vendor/ShanYanOfficial/framework/CL_ShanYanSDK.xcframework/Info.plist",
+          "bytes": 1220,
+          "sha256": "f991a53edd4a643b3e348dfd89c574eb831ba8bb626b9ee1f4abfe6c5cabe95c"
+        },
+        {
+          "path": "Vendor/ShanYanOfficial/framework/CL_ShanYanSDK.xcframework/ios-arm64/CL_ShanYanSDK.framework/CL_ShanYanSDK",
+          "bytes": 6435128,
+          "sha256": "2567157199aa6cb3b537e2200c1a01e793da8edd73376e5f1e6d16e51a4a8f62"
+        },
+        {
+          "path": "Vendor/ShanYanOfficial/framework/CL_ShanYanSDK.xcframework/ios-arm64/CL_ShanYanSDK.framework/Headers/CLCompleteResult.h",
+          "bytes": 1236,
+          "sha256": "3b137e50e150eaa69c3a807c4ac1905d7dbb78ecee7d5c9fc905a2d61d1fb4a0"
+        },
+        {
+          "path": "Vendor/ShanYanOfficial/framework/CL_ShanYanSDK.xcframework/ios-arm64/CL_ShanYanSDK.framework/Headers/CLFaceIDTool.h",
+          "bytes": 2605,
+          "sha256": "2a794d31aa5f68d417cd94b287ca5e91084da87090cf90a6ee804b4add2b08d3"
+        },
+        {
+          "path": "Vendor/ShanYanOfficial/framework/CL_ShanYanSDK.xcframework/ios-arm64/CL_ShanYanSDK.framework/Headers/CLShanYanSDKManager.h",
+          "bytes": 10916,
+          "sha256": "958ac025841c1b0ac6332cc4a92f7ed0abc46598bb446874faf8a08c0e95788b"
+        },
+        {
+          "path": "Vendor/ShanYanOfficial/framework/CL_ShanYanSDK.xcframework/ios-arm64/CL_ShanYanSDK.framework/Headers/CLUIConfigure.h",
+          "bytes": 24495,
+          "sha256": "678c40dc4c6ca3197dec44d5d52fdb39b4e46eeb326d51b115be949c9bc439b6"
+        },
+        {
+          "path": "Vendor/ShanYanOfficial/framework/CL_ShanYanSDK.xcframework/ios-arm64/CL_ShanYanSDK.framework/Headers/CL_ShanYanSDK.h",
+          "bytes": 649,
+          "sha256": "bce89a1df023a08b51ffe1a4552ed381f9d63ce178b6a9d293379f042c0508b2"
+        },
+        {
+          "path": "Vendor/ShanYanOfficial/framework/CL_ShanYanSDK.xcframework/ios-arm64/CL_ShanYanSDK.framework/Info.plist",
+          "bytes": 765,
+          "sha256": "9e41926629d3fd1cfba83acbb2390d30b87bde763669085ed08f04ae534d6d21"
+        },
+        {
+          "path": "Vendor/ShanYanOfficial/framework/CL_ShanYanSDK.xcframework/ios-arm64/CL_ShanYanSDK.framework/Modules/module.modulemap",
+          "bytes": 107,
+          "sha256": "4982b2ee7fa49dc51eb8bc628a78163e08dde0ea14780dbd5b3c5b387d706344"
+        },
+        {
+          "path": "Vendor/ShanYanOfficial/framework/CL_ShanYanSDK.xcframework/ios-arm64_x86_64-simulator/CL_ShanYanSDK.framework/CL_ShanYanSDK",
+          "bytes": 13023728,
+          "sha256": "fe70df0457a14dcbd3aec0acadce87db89c2282503599b492922f19b0c87fcb4"
+        },
+        {
+          "path": "Vendor/ShanYanOfficial/framework/CL_ShanYanSDK.xcframework/ios-arm64_x86_64-simulator/CL_ShanYanSDK.framework/Headers/CLCompleteResult.h",
+          "bytes": 1236,
+          "sha256": "3b137e50e150eaa69c3a807c4ac1905d7dbb78ecee7d5c9fc905a2d61d1fb4a0"
+        },
+        {
+          "path": "Vendor/ShanYanOfficial/framework/CL_ShanYanSDK.xcframework/ios-arm64_x86_64-simulator/CL_ShanYanSDK.framework/Headers/CLFaceIDTool.h",
+          "bytes": 2605,
+          "sha256": "2a794d31aa5f68d417cd94b287ca5e91084da87090cf90a6ee804b4add2b08d3"
+        },
+        {
+          "path": "Vendor/ShanYanOfficial/framework/CL_ShanYanSDK.xcframework/ios-arm64_x86_64-simulator/CL_ShanYanSDK.framework/Headers/CLShanYanSDKManager.h",
+          "bytes": 10916,
+          "sha256": "958ac025841c1b0ac6332cc4a92f7ed0abc46598bb446874faf8a08c0e95788b"
+        },
+        {
+          "path": "Vendor/ShanYanOfficial/framework/CL_ShanYanSDK.xcframework/ios-arm64_x86_64-simulator/CL_ShanYanSDK.framework/Headers/CLUIConfigure.h",
+          "bytes": 24495,
+          "sha256": "678c40dc4c6ca3197dec44d5d52fdb39b4e46eeb326d51b115be949c9bc439b6"
+        },
+        {
+          "path": "Vendor/ShanYanOfficial/framework/CL_ShanYanSDK.xcframework/ios-arm64_x86_64-simulator/CL_ShanYanSDK.framework/Headers/CL_ShanYanSDK.h",
+          "bytes": 649,
+          "sha256": "bce89a1df023a08b51ffe1a4552ed381f9d63ce178b6a9d293379f042c0508b2"
+        },
+        {
+          "path": "Vendor/ShanYanOfficial/framework/CL_ShanYanSDK.xcframework/ios-arm64_x86_64-simulator/CL_ShanYanSDK.framework/Info.plist",
+          "bytes": 745,
+          "sha256": "c58f206af60ec074fcc0b5ce37bdcad47b8950cabf13a7c402667115b975cc0f"
+        },
+        {
+          "path": "Vendor/ShanYanOfficial/framework/CL_ShanYanSDK.xcframework/ios-arm64_x86_64-simulator/CL_ShanYanSDK.framework/Modules/module.modulemap",
+          "bytes": 107,
+          "sha256": "4982b2ee7fa49dc51eb8bc628a78163e08dde0ea14780dbd5b3c5b387d706344"
+        },
+        {
+          "path": "Vendor/ShanYanOfficial/framework/CL_ShanYanSDK.xcframework/ios-arm64_x86_64-simulator/CL_ShanYanSDK.framework/_CodeSignature/CodeDirectory",
+          "bytes": 218,
+          "sha256": "4c6e5d8ea7217175a02d7e51a12cd03d5f2ec4cf15976c0663a38ce5db674388"
+        },
+        {
+          "path": "Vendor/ShanYanOfficial/framework/CL_ShanYanSDK.xcframework/ios-arm64_x86_64-simulator/CL_ShanYanSDK.framework/_CodeSignature/CodeRequirements",
+          "bytes": 12,
+          "sha256": "987920904eab650e75788c054aa0b0524e6a80bfc71aa32df8d237a61743f986"
+        },
+        {
+          "path": "Vendor/ShanYanOfficial/framework/CL_ShanYanSDK.xcframework/ios-arm64_x86_64-simulator/CL_ShanYanSDK.framework/_CodeSignature/CodeRequirements-1",
+          "bytes": 278,
+          "sha256": "ea7912a998be5ace736214e6184138724b22077d4bc126d912deadc2e8c95c8e"
+        },
+        {
+          "path": "Vendor/ShanYanOfficial/framework/CL_ShanYanSDK.xcframework/ios-arm64_x86_64-simulator/CL_ShanYanSDK.framework/_CodeSignature/CodeResources",
+          "bytes": 3648,
+          "sha256": "e2bd726ef987c1d95e3dcbb3dd61f3de28a2a11c1312d25c356f5940f16fe74f"
+        },
+        {
+          "path": "Vendor/ShanYanOfficial/framework/CL_ShanYanSDK.xcframework/ios-arm64_x86_64-simulator/CL_ShanYanSDK.framework/_CodeSignature/CodeSignature",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ],
+      "binaryTarget": {
+        "name": "CL_ShanYanSDK",
+        "path": "Vendor/ShanYanOfficial/framework/CL_ShanYanSDK.xcframework"
+      },
+      "officialRepository": "https://github.com/253CL/flash_iOS.git",
+      "officialCommit": "6252f1ee9fffffe9bdca8c74dcd22efc19b21592"
+    },
+    {
+      "name": "EAccountApiSDK",
+      "version": "4.0.3",
+      "versionEvidence": "4.0.3 (build 20230222)",
+      "archive": "flash_iOS-2.3.7.3.zip",
+      "archiveMember": "flash_iOS-2.3.7.3/framework/EAccountApiSDK.xcframework",
+      "terms": "21CN copyright, all rights reserved. No separate grant for independent public SDK redistribution found.",
+      "redistributionStatus": "unconfirmed_do_not_upload",
+      "acquisition": "official_git_submodule_pinned_commit",
+      "comparison": {
+        "matchedFiles": 20,
+        "differentFiles": 0
+      },
+      "files": [
+        {
+          "path": "Vendor/ShanYanOfficial/framework/EAccountApiSDK.xcframework/Info.plist",
+          "bytes": 1226,
+          "sha256": "3cfe9e1c8a59b7fba8625de2cc6af1fad137ea945b1cd69de3939ec5d6f38fd8"
+        },
+        {
+          "path": "Vendor/ShanYanOfficial/framework/EAccountApiSDK.xcframework/ios-arm64/EAccountApiSDK.framework/EAccountApiSDK",
+          "bytes": 2175384,
+          "sha256": "ddb319006236078100a356109e8feca161ddff23e246d800f1e747359ec29ec1"
+        },
+        {
+          "path": "Vendor/ShanYanOfficial/framework/EAccountApiSDK.xcframework/ios-arm64/EAccountApiSDK.framework/Headers/EAccountCTEConfig.h",
+          "bytes": 472,
+          "sha256": "25e14544e612febc8ded9edcb2bb3cb07baf3885c57533d79508d37f4eb3bc61"
+        },
+        {
+          "path": "Vendor/ShanYanOfficial/framework/EAccountApiSDK.xcframework/ios-arm64/EAccountApiSDK.framework/Headers/EAccountGCDAsyncSocket.h",
+          "bytes": 6546,
+          "sha256": "4cd88b3dbdaccdf3f77780eacb289751d302294e2c95712b9f6db6c61c3c5027"
+        },
+        {
+          "path": "Vendor/ShanYanOfficial/framework/EAccountApiSDK.xcframework/ios-arm64/EAccountApiSDK.framework/Headers/EAccountPreLoginConfigModel.h",
+          "bytes": 797,
+          "sha256": "8c41e548d7dad0bd956c0e11ae2cef6ad0327e4f860c8539542e2c3da71e0f33"
+        },
+        {
+          "path": "Vendor/ShanYanOfficial/framework/EAccountApiSDK.xcframework/ios-arm64/EAccountApiSDK.framework/Headers/EAccountSDK.h",
+          "bytes": 2535,
+          "sha256": "cda4700303fb9e96beb512a42c5600eb47b7cb818c6ef99172600aa6c56389f3"
+        },
+        {
+          "path": "Vendor/ShanYanOfficial/framework/EAccountApiSDK.xcframework/ios-arm64/EAccountApiSDK.framework/Info.plist",
+          "bytes": 774,
+          "sha256": "28c2d931ba3157ca4c2c40270c88148d376b54e4831e1ad154c9906f88e60728"
+        },
+        {
+          "path": "Vendor/ShanYanOfficial/framework/EAccountApiSDK.xcframework/ios-arm64/EAccountApiSDK.framework/PrivacyInfo.xcprivacy",
+          "bytes": 1202,
+          "sha256": "f69be2bb99d17f6a4f3827e46bd1fd435cdfa5cc0ab4b8158cc02651e8a3a411"
+        },
+        {
+          "path": "Vendor/ShanYanOfficial/framework/EAccountApiSDK.xcframework/ios-arm64_x86_64-simulator/EAccountApiSDK.framework/EAccountApiSDK",
+          "bytes": 4451584,
+          "sha256": "797c1b6d1a581b6539db6b5bdb20b4d1385a22eaec46feec7a625152ee36ca8d"
+        },
+        {
+          "path": "Vendor/ShanYanOfficial/framework/EAccountApiSDK.xcframework/ios-arm64_x86_64-simulator/EAccountApiSDK.framework/Headers/EAccountCTEConfig.h",
+          "bytes": 472,
+          "sha256": "25e14544e612febc8ded9edcb2bb3cb07baf3885c57533d79508d37f4eb3bc61"
+        },
+        {
+          "path": "Vendor/ShanYanOfficial/framework/EAccountApiSDK.xcframework/ios-arm64_x86_64-simulator/EAccountApiSDK.framework/Headers/EAccountGCDAsyncSocket.h",
+          "bytes": 6546,
+          "sha256": "4cd88b3dbdaccdf3f77780eacb289751d302294e2c95712b9f6db6c61c3c5027"
+        },
+        {
+          "path": "Vendor/ShanYanOfficial/framework/EAccountApiSDK.xcframework/ios-arm64_x86_64-simulator/EAccountApiSDK.framework/Headers/EAccountPreLoginConfigModel.h",
+          "bytes": 797,
+          "sha256": "8c41e548d7dad0bd956c0e11ae2cef6ad0327e4f860c8539542e2c3da71e0f33"
+        },
+        {
+          "path": "Vendor/ShanYanOfficial/framework/EAccountApiSDK.xcframework/ios-arm64_x86_64-simulator/EAccountApiSDK.framework/Headers/EAccountSDK.h",
+          "bytes": 2535,
+          "sha256": "cda4700303fb9e96beb512a42c5600eb47b7cb818c6ef99172600aa6c56389f3"
+        },
+        {
+          "path": "Vendor/ShanYanOfficial/framework/EAccountApiSDK.xcframework/ios-arm64_x86_64-simulator/EAccountApiSDK.framework/Info.plist",
+          "bytes": 754,
+          "sha256": "6c8f400bb3732ccc06e27b0c73dd77e36e05ddc5bae9df2d2d315e3ea7ddd77e"
+        },
+        {
+          "path": "Vendor/ShanYanOfficial/framework/EAccountApiSDK.xcframework/ios-arm64_x86_64-simulator/EAccountApiSDK.framework/PrivacyInfo.xcprivacy",
+          "bytes": 1202,
+          "sha256": "f69be2bb99d17f6a4f3827e46bd1fd435cdfa5cc0ab4b8158cc02651e8a3a411"
+        },
+        {
+          "path": "Vendor/ShanYanOfficial/framework/EAccountApiSDK.xcframework/ios-arm64_x86_64-simulator/EAccountApiSDK.framework/_CodeSignature/CodeDirectory",
+          "bytes": 224,
+          "sha256": "f07457a7e9ee20d03af4999235556d406a1b7521360eb32c67eb1b2e9d5317c1"
+        },
+        {
+          "path": "Vendor/ShanYanOfficial/framework/EAccountApiSDK.xcframework/ios-arm64_x86_64-simulator/EAccountApiSDK.framework/_CodeSignature/CodeRequirements",
+          "bytes": 12,
+          "sha256": "987920904eab650e75788c054aa0b0524e6a80bfc71aa32df8d237a61743f986"
+        },
+        {
+          "path": "Vendor/ShanYanOfficial/framework/EAccountApiSDK.xcframework/ios-arm64_x86_64-simulator/EAccountApiSDK.framework/_CodeSignature/CodeRequirements-1",
+          "bytes": 284,
+          "sha256": "d2964b7ec5a2b8350324d7d897e24f544038b71545998a6e48d282a647714b6e"
+        },
+        {
+          "path": "Vendor/ShanYanOfficial/framework/EAccountApiSDK.xcframework/ios-arm64_x86_64-simulator/EAccountApiSDK.framework/_CodeSignature/CodeResources",
+          "bytes": 3372,
+          "sha256": "844c227b2eb65e024421799985de32a571846dad549fe0008eb5afefb9a2d763"
+        },
+        {
+          "path": "Vendor/ShanYanOfficial/framework/EAccountApiSDK.xcframework/ios-arm64_x86_64-simulator/EAccountApiSDK.framework/_CodeSignature/CodeSignature",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ],
+      "binaryTarget": {
+        "name": "EAccountApiSDK",
+        "path": "Vendor/ShanYanOfficial/framework/EAccountApiSDK.xcframework"
+      },
+      "officialRepository": "https://github.com/253CL/flash_iOS.git",
+      "officialCommit": "6252f1ee9fffffe9bdca8c74dcd22efc19b21592"
+    },
+    {
+      "name": "OAuth",
+      "version": "6.3.0",
+      "versionEvidence": "6.3.0",
+      "archive": "flash_iOS-2.3.7.3.zip",
+      "archiveMember": "flash_iOS-2.3.7.3/framework/OAuth.xcframework",
+      "terms": "Copyright / all rights reserved. No separate grant for independent public SDK redistribution found.",
+      "redistributionStatus": "unconfirmed_do_not_upload",
+      "acquisition": "official_git_submodule_pinned_commit",
+      "comparison": {
+        "matchedFiles": 28,
+        "differentFiles": 0
+      },
+      "files": [
+        {
+          "path": "Vendor/ShanYanOfficial/framework/OAuth.xcframework/Info.plist",
+          "bytes": 1172,
+          "sha256": "ab74d3687a2758a3b1f7a7f0da315f0b8b1a714b81070bc3299254607cb1fe0a"
+        },
+        {
+          "path": "Vendor/ShanYanOfficial/framework/OAuth.xcframework/_CodeSignature/CodeDirectory",
+          "bytes": 149,
+          "sha256": "eefb56581bfb6a4c97dfc674b921b40850ce966dde80ed85b0369d8601479f3f"
+        },
+        {
+          "path": "Vendor/ShanYanOfficial/framework/OAuth.xcframework/_CodeSignature/CodeRequirements",
+          "bytes": 168,
+          "sha256": "f8965391964f96082923ee2ca4243577c3a7b8930fa3f4a5503ae1b4b3b1353f"
+        },
+        {
+          "path": "Vendor/ShanYanOfficial/framework/OAuth.xcframework/_CodeSignature/CodeRequirements-1",
+          "bytes": 197,
+          "sha256": "5962948c4c32d4672662b2db88c4701a790da4fcc1fc91e5d7cc8bb4720c97e4"
+        },
+        {
+          "path": "Vendor/ShanYanOfficial/framework/OAuth.xcframework/_CodeSignature/CodeResources",
+          "bytes": 9987,
+          "sha256": "35f0ed56706d1c2c66860360ad3d1b184f9a239d1de2e466fd976c795c01c00b"
+        },
+        {
+          "path": "Vendor/ShanYanOfficial/framework/OAuth.xcframework/_CodeSignature/CodeSignature",
+          "bytes": 9164,
+          "sha256": "03d0b9ca9a5dba6f27ff0c7486f4be06c70957318863acb69bd22a15401e192e"
+        },
+        {
+          "path": "Vendor/ShanYanOfficial/framework/OAuth.xcframework/ios-arm64/OAuth.framework/Headers/OAuth.h",
+          "bytes": 462,
+          "sha256": "2a033cf801c2fc5d8741fc618b8a53fe146a7a2c07150b17380b4274691a1679"
+        },
+        {
+          "path": "Vendor/ShanYanOfficial/framework/OAuth.xcframework/ios-arm64/OAuth.framework/Headers/ZUOAuthManager.h",
+          "bytes": 1551,
+          "sha256": "d022e8d0e919dd8b15c3860555bde5566b9c07d762455c055a1f3709f3cc75ba"
+        },
+        {
+          "path": "Vendor/ShanYanOfficial/framework/OAuth.xcframework/ios-arm64/OAuth.framework/Info.plist",
+          "bytes": 732,
+          "sha256": "874e7d52d5833db4e01ce599b24ea1e0e95fc82704813f83e2af014a17c8af6e"
+        },
+        {
+          "path": "Vendor/ShanYanOfficial/framework/OAuth.xcframework/ios-arm64/OAuth.framework/Modules/module.modulemap",
+          "bytes": 91,
+          "sha256": "8c07367a44acc8904e383d54d1be243ab9b26fe778243fb2d932b05ccb69fc37"
+        },
+        {
+          "path": "Vendor/ShanYanOfficial/framework/OAuth.xcframework/ios-arm64/OAuth.framework/OAuth",
+          "bytes": 394160,
+          "sha256": "6bb1c5bbc90743f114d5e2e481eca289cffaf8aceefd834a1d2d675aaccb0f62"
+        },
+        {
+          "path": "Vendor/ShanYanOfficial/framework/OAuth.xcframework/ios-arm64/OAuth.framework/PrivacyInfo.xcprivacy",
+          "bytes": 598,
+          "sha256": "68d4e3e51d8f9afe8d69ee4d6b0a3ca834f3952206967823b6937d082b8a8deb"
+        },
+        {
+          "path": "Vendor/ShanYanOfficial/framework/OAuth.xcframework/ios-arm64/OAuth.framework/_CodeSignature/CodeDirectory",
+          "bytes": 224,
+          "sha256": "0731637448f08812ce9aedd4270ad236ba5ef1d8c28ba72deca1bf6ef400083b"
+        },
+        {
+          "path": "Vendor/ShanYanOfficial/framework/OAuth.xcframework/ios-arm64/OAuth.framework/_CodeSignature/CodeRequirements",
+          "bytes": 176,
+          "sha256": "ccde6ece840a14ace66c14885ff1fc6a57fc2bfcb3e069fe193cf9336b69859f"
+        },
+        {
+          "path": "Vendor/ShanYanOfficial/framework/OAuth.xcframework/ios-arm64/OAuth.framework/_CodeSignature/CodeRequirements-1",
+          "bytes": 284,
+          "sha256": "0d1e964d2c0ebd3fff93c9772a668b25b2fc3828117c75aee2eb160ec5184135"
+        },
+        {
+          "path": "Vendor/ShanYanOfficial/framework/OAuth.xcframework/ios-arm64/OAuth.framework/_CodeSignature/CodeResources",
+          "bytes": 3006,
+          "sha256": "2556b0543a3ccd4afe4896bff844f89c414eb463854c3c24da5840a3e6bb6a43"
+        },
+        {
+          "path": "Vendor/ShanYanOfficial/framework/OAuth.xcframework/ios-arm64/OAuth.framework/_CodeSignature/CodeSignature",
+          "bytes": 4856,
+          "sha256": "1398775109af27edf1c6576b2f9667cfcc15b98234cb0af5bf8e3d445f2bf8ca"
+        },
+        {
+          "path": "Vendor/ShanYanOfficial/framework/OAuth.xcframework/ios-arm64_x86_64-simulator/OAuth.framework/Headers/OAuth.h",
+          "bytes": 462,
+          "sha256": "2a033cf801c2fc5d8741fc618b8a53fe146a7a2c07150b17380b4274691a1679"
+        },
+        {
+          "path": "Vendor/ShanYanOfficial/framework/OAuth.xcframework/ios-arm64_x86_64-simulator/OAuth.framework/Headers/ZUOAuthManager.h",
+          "bytes": 1551,
+          "sha256": "d022e8d0e919dd8b15c3860555bde5566b9c07d762455c055a1f3709f3cc75ba"
+        },
+        {
+          "path": "Vendor/ShanYanOfficial/framework/OAuth.xcframework/ios-arm64_x86_64-simulator/OAuth.framework/Info.plist",
+          "bytes": 712,
+          "sha256": "d0c7a8859d9fb17e6eeebfc85de0c373ebcef60ff3ce2d142a3d296e9afe0b8b"
+        },
+        {
+          "path": "Vendor/ShanYanOfficial/framework/OAuth.xcframework/ios-arm64_x86_64-simulator/OAuth.framework/Modules/module.modulemap",
+          "bytes": 91,
+          "sha256": "8c07367a44acc8904e383d54d1be243ab9b26fe778243fb2d932b05ccb69fc37"
+        },
+        {
+          "path": "Vendor/ShanYanOfficial/framework/OAuth.xcframework/ios-arm64_x86_64-simulator/OAuth.framework/OAuth",
+          "bytes": 747064,
+          "sha256": "12357995d601fa84467a5b6a8d792bf8c99db4c9962317580ae4980a96ecb1e1"
+        },
+        {
+          "path": "Vendor/ShanYanOfficial/framework/OAuth.xcframework/ios-arm64_x86_64-simulator/OAuth.framework/PrivacyInfo.xcprivacy",
+          "bytes": 598,
+          "sha256": "68d4e3e51d8f9afe8d69ee4d6b0a3ca834f3952206967823b6937d082b8a8deb"
+        },
+        {
+          "path": "Vendor/ShanYanOfficial/framework/OAuth.xcframework/ios-arm64_x86_64-simulator/OAuth.framework/_CodeSignature/CodeDirectory",
+          "bytes": 213,
+          "sha256": "4edeaa15fb36345b37f1edca66f6917845ce21b97462670742f978ca78ba8704"
+        },
+        {
+          "path": "Vendor/ShanYanOfficial/framework/OAuth.xcframework/ios-arm64_x86_64-simulator/OAuth.framework/_CodeSignature/CodeRequirements",
+          "bytes": 12,
+          "sha256": "987920904eab650e75788c054aa0b0524e6a80bfc71aa32df8d237a61743f986"
+        },
+        {
+          "path": "Vendor/ShanYanOfficial/framework/OAuth.xcframework/ios-arm64_x86_64-simulator/OAuth.framework/_CodeSignature/CodeRequirements-1",
+          "bytes": 273,
+          "sha256": "23132cf810bbbacf2b70e7db58fb49a0ebe7e922cc58d2f793b2e55fc6c1e4c0"
+        },
+        {
+          "path": "Vendor/ShanYanOfficial/framework/OAuth.xcframework/ios-arm64_x86_64-simulator/OAuth.framework/_CodeSignature/CodeResources",
+          "bytes": 3006,
+          "sha256": "f41813f0943457d1e32e784a2aee1d4afeaf9819c1bbe23500c43cfa9c8b6a44"
+        },
+        {
+          "path": "Vendor/ShanYanOfficial/framework/OAuth.xcframework/ios-arm64_x86_64-simulator/OAuth.framework/_CodeSignature/CodeSignature",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ],
+      "binaryTarget": {
+        "name": "OAuth",
+        "path": "Vendor/ShanYanOfficial/framework/OAuth.xcframework"
+      },
+      "officialRepository": "https://github.com/253CL/flash_iOS.git",
+      "officialCommit": "6252f1ee9fffffe9bdca8c74dcd22efc19b21592"
+    },
+    {
+      "name": "TYRZUISDK",
+      "version": "5.9.11",
+      "versionEvidence": "quick_login_iOS_5.9.11 (UAFSDKVERSION; plist 1.0 is generic)",
+      "archive": "flash_iOS-2.3.7.3.zip",
+      "archiveMember": "flash_iOS-2.3.7.3/framework/TYRZUISDK.xcframework",
+      "terms": "CMCC copyright / all rights reserved. No separate grant for independent public SDK redistribution found.",
+      "redistributionStatus": "unconfirmed_do_not_upload",
+      "acquisition": "official_git_submodule_pinned_commit",
+      "comparison": {
+        "matchedFiles": 24,
+        "differentFiles": 0
+      },
+      "files": [
+        {
+          "path": "Vendor/ShanYanOfficial/framework/TYRZUISDK.xcframework/Info.plist",
+          "bytes": 1266,
+          "sha256": "3cc6768c7e1322dd7deb52660ad22f4d39f43b4283021cd9c55579a9ce2af793"
+        },
+        {
+          "path": "Vendor/ShanYanOfficial/framework/TYRZUISDK.xcframework/ios-arm64_arm64e/TYRZUISDK.framework/Headers/TYRZUISDK.h",
+          "bytes": 135,
+          "sha256": "55da5cb3b5e8c0f4dc6832e786246decef12053770d61eee005f0a291bee8b4f"
+        },
+        {
+          "path": "Vendor/ShanYanOfficial/framework/TYRZUISDK.xcframework/ios-arm64_arm64e/TYRZUISDK.framework/Headers/UAFCustomModel.h",
+          "bytes": 9134,
+          "sha256": "09b032b49272bd99731367ab585073e5020f41b572e6d51599dbbbbded497c1c"
+        },
+        {
+          "path": "Vendor/ShanYanOfficial/framework/TYRZUISDK.xcframework/ios-arm64_arm64e/TYRZUISDK.framework/Headers/UAFEnums.h",
+          "bytes": 713,
+          "sha256": "fecbac5b27ebf5eff528820c4679e39ce6560c440429226fcd680e5bbc437171"
+        },
+        {
+          "path": "Vendor/ShanYanOfficial/framework/TYRZUISDK.xcframework/ios-arm64_arm64e/TYRZUISDK.framework/Headers/UAFSDKErrorCode.h",
+          "bytes": 2634,
+          "sha256": "cf951a4dbd097a95258a3cad0fd8b356d635cd3f04a4c205ea24a1bb982fd312"
+        },
+        {
+          "path": "Vendor/ShanYanOfficial/framework/TYRZUISDK.xcframework/ios-arm64_arm64e/TYRZUISDK.framework/Headers/UAFSDKLogin.h",
+          "bytes": 2623,
+          "sha256": "c8828a90f7e8e264bcd916558ab96935ad0a6fb92ee7de30ae713bdcee5dc8f0"
+        },
+        {
+          "path": "Vendor/ShanYanOfficial/framework/TYRZUISDK.xcframework/ios-arm64_arm64e/TYRZUISDK.framework/Info.plist",
+          "bytes": 763,
+          "sha256": "6c71f3e68f3350b192571b69a4e8c6d38ca92a30fec518dd268f2f21ea4ca80b"
+        },
+        {
+          "path": "Vendor/ShanYanOfficial/framework/TYRZUISDK.xcframework/ios-arm64_arm64e/TYRZUISDK.framework/Modules/module.modulemap",
+          "bytes": 99,
+          "sha256": "1d0a514c558effe83e1767b3d4a1ee3a08c032e336be7c3d0226871a2af6c4cd"
+        },
+        {
+          "path": "Vendor/ShanYanOfficial/framework/TYRZUISDK.xcframework/ios-arm64_arm64e/TYRZUISDK.framework/PrivacyInfo.xcprivacy",
+          "bytes": 1202,
+          "sha256": "ee6e969a0b78c763f856182d982f1e913839edca55d02aa95e94aef40b1ca8d6"
+        },
+        {
+          "path": "Vendor/ShanYanOfficial/framework/TYRZUISDK.xcframework/ios-arm64_arm64e/TYRZUISDK.framework/TYRZUISDK",
+          "bytes": 2161000,
+          "sha256": "bc961031d885c89532b32aa2132b402ca1c8bc6c9ba9f4c56d0ad4f5b6216c66"
+        },
+        {
+          "path": "Vendor/ShanYanOfficial/framework/TYRZUISDK.xcframework/ios-arm64_arm64e_x86_64-simulator/TYRZUISDK.framework/Headers/TYRZUISDK.h",
+          "bytes": 135,
+          "sha256": "55da5cb3b5e8c0f4dc6832e786246decef12053770d61eee005f0a291bee8b4f"
+        },
+        {
+          "path": "Vendor/ShanYanOfficial/framework/TYRZUISDK.xcframework/ios-arm64_arm64e_x86_64-simulator/TYRZUISDK.framework/Headers/UAFCustomModel.h",
+          "bytes": 9134,
+          "sha256": "09b032b49272bd99731367ab585073e5020f41b572e6d51599dbbbbded497c1c"
+        },
+        {
+          "path": "Vendor/ShanYanOfficial/framework/TYRZUISDK.xcframework/ios-arm64_arm64e_x86_64-simulator/TYRZUISDK.framework/Headers/UAFEnums.h",
+          "bytes": 713,
+          "sha256": "fecbac5b27ebf5eff528820c4679e39ce6560c440429226fcd680e5bbc437171"
+        },
+        {
+          "path": "Vendor/ShanYanOfficial/framework/TYRZUISDK.xcframework/ios-arm64_arm64e_x86_64-simulator/TYRZUISDK.framework/Headers/UAFSDKErrorCode.h",
+          "bytes": 2634,
+          "sha256": "cf951a4dbd097a95258a3cad0fd8b356d635cd3f04a4c205ea24a1bb982fd312"
+        },
+        {
+          "path": "Vendor/ShanYanOfficial/framework/TYRZUISDK.xcframework/ios-arm64_arm64e_x86_64-simulator/TYRZUISDK.framework/Headers/UAFSDKLogin.h",
+          "bytes": 2623,
+          "sha256": "c8828a90f7e8e264bcd916558ab96935ad0a6fb92ee7de30ae713bdcee5dc8f0"
+        },
+        {
+          "path": "Vendor/ShanYanOfficial/framework/TYRZUISDK.xcframework/ios-arm64_arm64e_x86_64-simulator/TYRZUISDK.framework/Info.plist",
+          "bytes": 743,
+          "sha256": "e2ddf04b5280e890b97fa62c84a871e9524f50d37e69e455b878c6a3beac8be8"
+        },
+        {
+          "path": "Vendor/ShanYanOfficial/framework/TYRZUISDK.xcframework/ios-arm64_arm64e_x86_64-simulator/TYRZUISDK.framework/Modules/module.modulemap",
+          "bytes": 99,
+          "sha256": "1d0a514c558effe83e1767b3d4a1ee3a08c032e336be7c3d0226871a2af6c4cd"
+        },
+        {
+          "path": "Vendor/ShanYanOfficial/framework/TYRZUISDK.xcframework/ios-arm64_arm64e_x86_64-simulator/TYRZUISDK.framework/PrivacyInfo.xcprivacy",
+          "bytes": 1202,
+          "sha256": "ee6e969a0b78c763f856182d982f1e913839edca55d02aa95e94aef40b1ca8d6"
+        },
+        {
+          "path": "Vendor/ShanYanOfficial/framework/TYRZUISDK.xcframework/ios-arm64_arm64e_x86_64-simulator/TYRZUISDK.framework/TYRZUISDK",
+          "bytes": 3104968,
+          "sha256": "3f9a5925ea0c156e5d3d0f06fd94c7bdf6ef3b2b6dd547ea0789b954bfbf7652"
+        },
+        {
+          "path": "Vendor/ShanYanOfficial/framework/TYRZUISDK.xcframework/ios-arm64_arm64e_x86_64-simulator/TYRZUISDK.framework/_CodeSignature/CodeDirectory",
+          "bytes": 226,
+          "sha256": "5ad459df67a368be00d16d8139d0aa5b5912296cf0cebaa022352865a2aee22a"
+        },
+        {
+          "path": "Vendor/ShanYanOfficial/framework/TYRZUISDK.xcframework/ios-arm64_arm64e_x86_64-simulator/TYRZUISDK.framework/_CodeSignature/CodeRequirements",
+          "bytes": 12,
+          "sha256": "987920904eab650e75788c054aa0b0524e6a80bfc71aa32df8d237a61743f986"
+        },
+        {
+          "path": "Vendor/ShanYanOfficial/framework/TYRZUISDK.xcframework/ios-arm64_arm64e_x86_64-simulator/TYRZUISDK.framework/_CodeSignature/CodeRequirements-1",
+          "bytes": 286,
+          "sha256": "603c5f5d81ba325f9032e944daac40a30d8ac6b171e2983e1a214f911256bc0d"
+        },
+        {
+          "path": "Vendor/ShanYanOfficial/framework/TYRZUISDK.xcframework/ios-arm64_arm64e_x86_64-simulator/TYRZUISDK.framework/_CodeSignature/CodeResources",
+          "bytes": 3916,
+          "sha256": "da80ef65bd14060cd98cfaa04f2e395e5f101ce9a3b6bbdac9e5d714f17bd6e0"
+        },
+        {
+          "path": "Vendor/ShanYanOfficial/framework/TYRZUISDK.xcframework/ios-arm64_arm64e_x86_64-simulator/TYRZUISDK.framework/_CodeSignature/CodeSignature",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ],
+      "binaryTarget": {
+        "name": "TYRZUISDK",
+        "path": "Vendor/ShanYanOfficial/framework/TYRZUISDK.xcframework"
+      },
+      "officialRepository": "https://github.com/253CL/flash_iOS.git",
+      "officialCommit": "6252f1ee9fffffe9bdca8c74dcd22efc19b21592"
+    },
+    {
+      "name": "WechatOpenSDK",
+      "version": "2.0.5",
+      "versionEvidence": "Bundled README SDK2.0.5; plist 1.0 is generic",
+      "archive": "OpenSDK2.0.5.zip",
+      "archiveMember": "WechatOpenSDK.xcframework",
+      "terms": "Podspec declares Copyright, Tencent, all rights reserved. No independent public SDK rehosting grant found.",
+      "redistributionStatus": "unconfirmed_do_not_upload",
+      "acquisition": "direct_official_tencent_binary_target_url",
+      "comparison": {
+        "matchedFiles": 17,
+        "differentFiles": 0
+      },
+      "files": [
+        {
+          "path": "Vendor/WechatOpenSDK.xcframework/Info.plist",
+          "bytes": 1220,
+          "sha256": "f8da2753bcf3448b3dce6813137b6e7e5850a6af52f08d07c9f449b4e25dbb8d"
+        },
+        {
+          "path": "Vendor/WechatOpenSDK.xcframework/PrivacyInfo.xcprivacy",
+          "bytes": 461,
+          "sha256": "dc8d7e1f9a7da7f3381f30746b59206ee62ce225b69fe3bcbb66234f8459be35"
+        },
+        {
+          "path": "Vendor/WechatOpenSDK.xcframework/README.txt",
+          "bytes": 4579,
+          "sha256": "128b1a1d879dbc2c74f2b9d17d18e4db7670ab3773e79f6614b1ff4ef37aea87"
+        },
+        {
+          "path": "Vendor/WechatOpenSDK.xcframework/ios-arm64/WechatOpenSDK.framework/Headers/WXApi.h",
+          "bytes": 8673,
+          "sha256": "124f15d10fece25f2517ac55a82d8dd17457bf3c79e901a7e710d40e6968778f"
+        },
+        {
+          "path": "Vendor/WechatOpenSDK.xcframework/ios-arm64/WechatOpenSDK.framework/Headers/WXApiObject.h",
+          "bytes": 37710,
+          "sha256": "140af3b6b76a0bacc5cb0ff0533175f1752a5c7c3f2e8af3730a535742536a4d"
+        },
+        {
+          "path": "Vendor/WechatOpenSDK.xcframework/ios-arm64/WechatOpenSDK.framework/Headers/WechatAuthSDK.h",
+          "bytes": 1999,
+          "sha256": "797e9cb595b590b961c3f85334d58e24f8f40698301c6c237b80a374604a03e7"
+        },
+        {
+          "path": "Vendor/WechatOpenSDK.xcframework/ios-arm64/WechatOpenSDK.framework/Headers/WechatOpenSDK.h",
+          "bytes": 216,
+          "sha256": "4fe88232acfe06245a21a04f18959dd7e762af4947e711dba5df0ce222da5520"
+        },
+        {
+          "path": "Vendor/WechatOpenSDK.xcframework/ios-arm64/WechatOpenSDK.framework/Info.plist",
+          "bytes": 417,
+          "sha256": "bb08b10ae4a3ffa049761720f5c51a5c2979301a90e4531b86a2e45bb33894c1"
+        },
+        {
+          "path": "Vendor/WechatOpenSDK.xcframework/ios-arm64/WechatOpenSDK.framework/Modules/module.modulemap",
+          "bytes": 111,
+          "sha256": "21b015268e0a8321610ba0cc57c226d68365f7e70110bb945f3f0f13d346158f"
+        },
+        {
+          "path": "Vendor/WechatOpenSDK.xcframework/ios-arm64/WechatOpenSDK.framework/WechatOpenSDK",
+          "bytes": 4381592,
+          "sha256": "ad63b3f2efcc105c40ba61d982d81e7028fa7f9266e1384a50fa0543bd770501"
+        },
+        {
+          "path": "Vendor/WechatOpenSDK.xcframework/ios-arm64_x86_64-simulator/WechatOpenSDK.framework/Headers/WXApi.h",
+          "bytes": 8673,
+          "sha256": "124f15d10fece25f2517ac55a82d8dd17457bf3c79e901a7e710d40e6968778f"
+        },
+        {
+          "path": "Vendor/WechatOpenSDK.xcframework/ios-arm64_x86_64-simulator/WechatOpenSDK.framework/Headers/WXApiObject.h",
+          "bytes": 37710,
+          "sha256": "140af3b6b76a0bacc5cb0ff0533175f1752a5c7c3f2e8af3730a535742536a4d"
+        },
+        {
+          "path": "Vendor/WechatOpenSDK.xcframework/ios-arm64_x86_64-simulator/WechatOpenSDK.framework/Headers/WechatAuthSDK.h",
+          "bytes": 1999,
+          "sha256": "797e9cb595b590b961c3f85334d58e24f8f40698301c6c237b80a374604a03e7"
+        },
+        {
+          "path": "Vendor/WechatOpenSDK.xcframework/ios-arm64_x86_64-simulator/WechatOpenSDK.framework/Headers/WechatOpenSDK.h",
+          "bytes": 216,
+          "sha256": "4fe88232acfe06245a21a04f18959dd7e762af4947e711dba5df0ce222da5520"
+        },
+        {
+          "path": "Vendor/WechatOpenSDK.xcframework/ios-arm64_x86_64-simulator/WechatOpenSDK.framework/Info.plist",
+          "bytes": 417,
+          "sha256": "bb08b10ae4a3ffa049761720f5c51a5c2979301a90e4531b86a2e45bb33894c1"
+        },
+        {
+          "path": "Vendor/WechatOpenSDK.xcframework/ios-arm64_x86_64-simulator/WechatOpenSDK.framework/Modules/module.modulemap",
+          "bytes": 111,
+          "sha256": "21b015268e0a8321610ba0cc57c226d68365f7e70110bb945f3f0f13d346158f"
+        },
+        {
+          "path": "Vendor/WechatOpenSDK.xcframework/ios-arm64_x86_64-simulator/WechatOpenSDK.framework/WechatOpenSDK",
+          "bytes": 8816592,
+          "sha256": "f0b0c111203a45057e2f44b2ba1f1c4213eefc434da97eb414fe30e10e4d88d4"
+        }
+      ],
+      "binaryTarget": {
+        "name": "WechatOpenSDK",
+        "url": "https://dldir1.qq.com/WechatWebDev/opensdk/XCFramework/OpenSDK2.0.5.zip",
+        "checksum": "00e7c16d76de05cae3f96fd051b928147a17e2047169a5a6e10631a293f0dd14"
+      }
+    }
+  ],
+  "termsSources": [
+    {
+      "url": "https://raw.githubusercontent.com/253CL/flash_iOS/2.3.7.3/LICENSE",
+      "evidenceFile": "ShanYan-LICENSE.txt",
+      "sha256": "87954a8b5fca45adc9e10d6d571d95908bc3979c8d48a0ef2731f685de0e956b"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/253CL/flash_iOS/2.3.7.3/CL_ShanYanSDK.podspec",
+      "evidenceFile": "CL_ShanYanSDK.podspec",
+      "sha256": "3f201e701aac8d0fc584a00b25ca738f654d94927a31c6834640c0fc09ac92d5"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/CocoaPods/Specs/master/Specs/9/7/f/WechatOpenSDK-XCFramework/2.0.5/WechatOpenSDK-XCFramework.podspec.json",
+      "evidenceFile": "WechatOpenSDK-XCFramework.podspec.json",
+      "sha256": "e60fabd88e6d521f27039717dd8bd38b6f593dcb4cc6784109e82efcdff9aac2"
+    }
+  ],
+  "swiftPM": {
+    "toolchain": "Apple Swift 6.4 (swiftlang-6.4.0.34.1), Xcode 27.1 (27A9275)",
+    "sourceURL": "https://raw.githubusercontent.com/swiftlang/swift-package-manager/main/Sources/Workspace/Workspace%2BBinaryArtifacts.swift",
+    "sourceSHA256": "dcc0fb4f2c308d46336e5a622479719fde41f5c69c67b80f91b9b9a540e44b60",
+    "sourceSnapshot": "SwiftPM-BinaryArtifactsManager.swift",
+    "sourceLines": {
+      "discoveryCallWithoutTargetName": 385,
+      "multipleArtifactsReturnLast": 773,
+      "recursiveDiscovery": 789
+    },
+    "sharedArchiveDecision": "blocked_for_four_direct_url_targets",
+    "reason": "Recursive discovery returns the last artifact when multiple candidates exist. No target name is passed to artifact discovery. Reusing this archive URL for four names does not select four corresponding XCFrameworks.",
+    "wechat": {
+      "directOfficialURLValidated": true,
+      "validation": "Isolated swift package resolve exited 0; workspace-state identifies WechatOpenSDK.xcframework and the expected remote URL/checksum. Resolution only; no app build/link validation claimed.",
+      "evidence": "swiftpm-wechat-result.json",
+      "workspaceState": "workspace-state.json"
+    },
+    "sharedArchiveActualTest": {
+      "resolveExitCode": 0,
+      "selectedArtifactForAllFourTargets": "OAuth.xcframework",
+      "conclusion": "Incorrect selection despite successful resolution. Per-target extraction directories do not introduce target-name filtering.",
+      "evidence": "swiftpm-shanyan-multi-result.json"
+    },
+    "submoduleSupport": {
+      "sourceURL": "https://raw.githubusercontent.com/swiftlang/swift-package-manager/main/Sources/SourceControl/GitRepository.swift",
+      "sourceSnapshot": "swiftpm-repository-manager.swift",
+      "sourceSHA256": "e90d25288f91ac79d07803e8115697ba3cd5f4088a132b8db8afa4d486145545",
+      "sourceBehavior": "checkout updates submodules using git submodule update --init --recursive",
+      "sourceLines": [
+        920,
+        1017,
+        1025
+      ],
+      "validationScope": "Remote consumer swift package resolve exited 0 at package commit 7fcce4a6ef5349a1226dfa3a22be3e37d95ad56f; the official submodule was fetched successfully. Application build and linking remain pending."
+    },
+    "currentManifestValidation": {
+      "dumpPackage": "passed",
+      "submodulePathTargets": 4,
+      "directOfficialURLTargets": 1,
+      "remoteConsumerResolution": "passed",
+      "applicationBuild": "passed: simulator Debug/Release and unsigned iOS arm64"
+    },
+    "remoteConsumerResolution": {
+      "checkedAt": "2026-12-07",
+      "packageCommit": "7fcce4a6ef5349a1226dfa3a22be3e37d95ad56f",
+      "command": "swift package resolve",
+      "exitCode": 0,
+      "officialSubmoduleCheckout": "passed",
+      "wechatDownloadAndChecksum": "passed",
+      "applicationBuild": "passed: simulator Debug/Release and unsigned iOS arm64"
+    }
+  },
+  "manifestChanges": "Four binary targets use Vendor/ShanYanOfficial/framework/<name>.xcframework; WechatOpenSDK uses the official Tencent URL and SHA-256.",
+  "validation": {
+    "checkedAt": "2026-12-07",
+    "frameworkFilesVerifiedAgainstOfficialArchives": 111,
+    "officialSubmoduleFilesComparedToExistingVersion": 94,
+    "submoduleDifferentFiles": 0,
+    "archiveChecksumsVerified": true,
+    "binaryTargetCount": 5,
+    "pathBinaryTargetsInsideOfficialSubmodule": 4,
+    "directOfficialURLBinaryTargets": 1,
+    "applicationLocalPackageException": false,
+    "gitlinkCommitVerified": "6252f1ee9fffffe9bdca8c74dcd22efc19b21592",
+    "dumpPackage": "passed",
+    "remoteConsumerCheckout": "passed",
+    "remoteConsumerResolutionExitCode": 0,
+    "remoteConsumerPackageCommit": "7fcce4a6ef5349a1226dfa3a22be3e37d95ad56f",
+    "wechatDownloadAndChecksum": "passed",
+    "applicationBuild": "passed: simulator Debug/Release and unsigned iOS arm64"
+  },
+  "officialSubmodule": {
+    "url": "https://github.com/253CL/flash_iOS.git",
+    "path": "Vendor/ShanYanOfficial",
+    "tag": "2.3.7.3",
+    "tagObject": "5501ad4fb3c263414f677342cf57d650b2a76fa3",
+    "commit": "6252f1ee9fffffe9bdca8c74dcd22efc19b21592",
+    "pinning": "Parent Git tree records mode 160000 gitlink at the peeled commit; tag object is not the checkout commit.",
+    "shallow": true,
+    "binaryTargetPathPattern": "Vendor/ShanYanOfficial/framework/<name>.xcframework",
+    "acquisition": "SwiftPM recursively initializes Git submodules while checking out a remote Git package; carrier files are fetched from official 253CL/flash_iOS, not rehosted by FLS.",
+    "verifiedLocally": {
+      "gitlinkMode": "160000",
+      "gitlinkCommit": "6252f1ee9fffffe9bdca8c74dcd22efc19b21592",
+      "checkoutCommit": "6252f1ee9fffffe9bdca8c74dcd22efc19b21592",
+      "frameworkFilesCompared": 94,
+      "differentFiles": 0
+    },
+    "consumerRemoteCheckoutValidation": "Passed: remote consumer swift package resolve exited 0 at package commit 7fcce4a6ef5349a1226dfa3a22be3e37d95ad56f and fetched the official pinned submodule. Application simulator Debug/Release and unsigned iOS arm64 builds passed.",
+    "comparisonEvidence": "native-submodule-comparison.json"
+  },
+  "evidenceAvailability": "Evidence filenames identify retained audit records; archives, probe checkouts and logs are maintained outside this repository and are not release assets.",
+  "additionalDistributionAudit": {
+    "labelledVersion": "2.3.7.7",
+    "action": "Audit provenance only; not included in the package and not used to upgrade the pinned 2.3.7.3 dependency.",
+    "documentsFound": [
+      "文档地址.txt"
+    ],
+    "documentLinks": [
+      "https://doc.chuanglan.com/docs/G3B3HGNOJKODLXKU",
+      "https://doc.chuanglan.com/docs/2G0TG3LHHW4IQ3YM",
+      "https://doc.chuanglan.com/docs/ISLGFM1T6JNCP6J8",
+      "https://github.com/wanshu-sdk/shanyan_demo_ios"
+    ],
+    "initialTermsFinding": "No independent standalone SDK redistribution grant found in the supplied files during initial inspection. Linked-document license review remains incomplete.",
+    "comparisonSummary": "File differences exist despite several unchanged embedded version strings; no upgrade inferred from folder name.",
+    "evidence": "new-sdk-2.3.7.7-audit.json",
+    "directoryBasename": "闪验SDK_IOS_v2.3.7.7_2026.9.11"
+  }
+}
