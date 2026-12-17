@@ -33,6 +33,14 @@ SHA-256: 00e7c16d76de05cae3f96fd051b928147a17e2047169a5a6e10631a293f0dd14
 
 详细版本、来源、许可冲突和校验记录见 [REDISTRIBUTION.md](REDISTRIBUTION.md) 与 [Provenance/source.json](Provenance/source.json)。`闪验SDK_IOS_v2.3.7.7_2026.9.11` 仅用于来源审计，不用于升级当前依赖。
 
+## 微信框架的归档兼容性验证
+
+腾讯 OpenSDK 2.0.5 的两个切片缺少 `CFBundleSupportedPlatforms`。Xcode 27.1 嵌入静态框架时，可能用宿主的最低版本生成占位二进制，却保留原 plist 中的 `MinimumOSVersion`，导致两者不一致。
+
+在 macOS 上可使用 `Scripts/prepare-wechat-xcframework.sh /path/to/OpenSDK2.0.5.zip /path/to/WechatOpenSDK-fixed.zip` 生成本地验证副本。脚本校验官方 ZIP 的 SHA-256，仅给两个切片的 plist 增加对应的平台声明，保留最低版本、二进制和资源，并输出新 ZIP 的 SHA-256。请将输入和输出放在仓库之外。`Package.swift` 继续引用腾讯官方 ZIP；产物仅用于隔离验证，不应推送或附到 Release。
+
+已用 Xcode 27.1 在隔离环境验证话粒的签名 Release 归档：补齐平台声明后，微信框架的 plist 和占位二进制均为 iOS 12.0，框架与 App 的本地签名校验通过。App Store Connect 的 Validate App 尚未执行。
+
 ## 验证状态
 
 已验证官方 submodule 固定提交，四框架共 94 个文件与原依赖逐字节一致，`swift package dump-package` 通过。
