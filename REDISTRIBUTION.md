@@ -1,5 +1,7 @@
 # Vendor provenance and remote acquisition
 
+Current package scope: only the pinned official ShanYan and carrier frameworks are SwiftPM dependencies. WeChat OpenSDK is managed by the consuming app. References to WeChat resolution below document the original `v0.1.0` integration.
+
 Reviewed 2026-12-07. The selected design is a fully remote application package dependency: four pinned vendor frameworks through an official Git submodule, plus WeChat through Tencent's direct archive. Consumers obtain vendor files directly from the official sources during package resolution. Remote consumer resolution has passed; application build and linking remain pending.
 
 ## Publication decision
